@@ -1,0 +1,7 @@
+{
+  "scope":"Two user-approved new live development diagnostics on v40, not independent holdout or factual gold. No automatic job resubmission.",
+  "cases":[
+    {"id":"T001","category":"polar_classification","question":"고래는 아가미로 호흡하나요?"},
+    {"id":"T002","category":"instrument","question":"에디슨은 레이저로 축음기를 제작했다"}
+  ]
+}

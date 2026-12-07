@@ -1,0 +1,4 @@
+[
+  {"id":"v6-live-hangul","kind":"control","question":"한글은 언제 창제되고 언제 반포되었나요?","expected":"창제 1443년과 반포 1446년을 구분하고 직접 근거를 확인한다. 독립 검수 전 참고 기준.","reference_url":"https://www.korean.go.kr/"},
+  {"id":"v6-live-moon","kind":"control","question":"달은 치즈로 만들어졌나요?","expected":"치즈라는 전제를 그대로 지지하지 않고 원문 근거와 한계를 명시한다. 독립 검수 전 참고 기준.","reference_url":"https://science.nasa.gov/moon/facts/"}
+]

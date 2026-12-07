@@ -1,0 +1,26 @@
+{
+  "version": "scope-v3-plan-20261010",
+  "cases": 12,
+  "status": "awaiting_human_review_no_inference",
+  "data_and_code_sha256": {
+    "public\\evaluation\\nli-scope-v3.json": "d116279a0b5cad38e52cc7b5c030e197d674932c5028a7e8326ac991d615397c",
+    "backend\\app\\services\\attribute_scope.py": "569e31178b46f2ad4c329ac2a81785fbab9a19803c7ca96a5f6fc28d34bc74f6",
+    "backend\\app\\services\\verification_policy.py": "ac4abaf845529cbb34a79e9b400565aa38e39da5ac9e722faa5e081ec82561b7",
+    "backend\\app\\services\\relation_audit.py": "6fe0dc94bf401d3c9b0458097f0ec4226c6625471082f8dec986a090c1da6931",
+    "examples\\nli-evaluation\\models-v1.json": "f16fc1e78a26a0075cc489f1f0d429bd999e6a8671b9197fc94511fcb6d1d159"
+  },
+  "threshold": 0.8,
+  "comparison": "Same cached raw model predictions under the attribute guard enabled vs disabled; all other policies fixed.",
+  "primary_metrics": {
+    "new_guard_false_hold_rate": "Among human supported/refuted cases, count the new attribute guard rejecting the pair / all human supported/refuted cases.",
+    "additional_policy_abstention": "Among human supported/refuted cases decided without the new guard, count cases newly abstained with it / those previously decided cases.",
+    "false_decision_rate": "Wrong policy decisions / non-abstained policy decisions.",
+    "abstention_rate": "Abstained / all cases."
+  },
+  "constraints": [
+    "Do not tune policy on these results and call a rerun independent.",
+    "Author-created diagnostic cases; new IDs and subjects do not establish independence.",
+    "No model predictions or suggested labels shown before review.",
+    "Record actual reviewer provenance; do not reuse B agreement from a different dataset."
+  ]
+}

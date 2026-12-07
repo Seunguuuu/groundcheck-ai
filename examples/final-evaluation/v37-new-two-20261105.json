@@ -1,0 +1,7 @@
+{
+  "scope": "Two new user-approved live development diagnostics on v37. Not holdout, factual gold, or business validation. No automatic resubmission.",
+  "cases": [
+    {"id":"N001","category":"objective_question","question":"국제우주정거장은 지구 주위를 공전하나요?"},
+    {"id":"N002","category":"asserted_instrument","question":"장영실은 레이저로 자격루를 제작했다"}
+  ]
+}

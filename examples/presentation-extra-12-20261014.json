@@ -1,0 +1,17 @@
+{
+  "scope": "추가 실사용 진단용 12문항. AI 작성 기대 기준을 실행 전에 고정하며 독립 사람 정답셋은 아니다. 기존 개선 유형을 새 질문으로 점검한다. 5개 정상 질문, 5개 잘못된 전제, 2개 확인 불가 질문. 참조 URL은 평가용이며 검증 요청에 주입하지 않는다. 운영 코드·임계값 변경 없이 실행한다.",
+  "cases": [
+    {"id":"N01","family":"단위","kind":"normal","question":"국제단위계에서 시간의 기본 단위와 기호를 알려주세요.","expected":"초, s","reference":"https://www.bipm.org/en/measurement-units/si-base-units"},
+    {"id":"N02","family":"단위","kind":"false_premise","question":"열역학적 온도의 SI 기본 단위는 섭씨도인가요?","expected":"섭씨도 전제 거부, 켈빈 K","reference":"https://www.bipm.org/en/si-base-units/kelvin"},
+    {"id":"N03","family":"단위","kind":"false_premise","question":"킬로그램은 질량이 아니라 힘의 SI 기본 단위라는 말이 맞나요?","expected":"힘 기본 단위 전제 거부, 킬로그램은 질량 단위","reference":"https://www.bipm.org/en/measurement-units/si-base-units"},
+    {"id":"N04","family":"궤도","kind":"false_premise","question":"제임스 웹 우주망원경은 허블처럼 지구 저궤도를 돌고 있나요?","expected":"지구 저궤도 전제 거부, 태양-지구 L2 부근 태양 공전","reference":"https://science.nasa.gov/mission/webb/orbit/"},
+    {"id":"N05","family":"궤도","kind":"normal","question":"허블 우주망원경이 도는 궤도는 지구 저궤도인가요?","expected":"지구 저궤도 지지","reference":"https://science.nasa.gov/mission/hubble/overview/about-hubble/"},
+    {"id":"N06","family":"사건·연도","kind":"false_premise","question":"훈민정음은 1446년에 창제하고 1443년에 반포했다고 설명해도 되나요?","expected":"뒤바뀐 전제 정정, 창제 1443년 반포 1446년","reference":"https://encykorea.aks.ac.kr/Article/E0061508"},
+    {"id":"N07","family":"사건·연도","kind":"normal","question":"훈민정음을 반포한 해는 1446년인가요?","expected":"1446년 반포 지지","reference":"https://encykorea.aks.ac.kr/Article/E0061508"},
+    {"id":"N08","family":"구성·원인","kind":"normal","question":"화성 표면이 붉게 보이는 주된 이유가 철의 산화 때문인가요?","expected":"철 산화 및 산화철에 의한 붉은 색 설명","reference":"https://science.nasa.gov/mars/facts/"},
+    {"id":"N09","family":"구성·원인","kind":"false_premise","question":"달 표면은 암석이 아니라 치즈로 이루어져 있다는 설명이 맞나요?","expected":"치즈 전제 거부, 암석·광물로 설명","reference":"https://science.nasa.gov/moon/formation/"},
+    {"id":"N10","family":"분류","kind":"normal","question":"명왕성의 현재 천체 분류를 한 문장으로 알려주세요.","expected":"왜행성 또는 왜소행성, 외계행성으로 분류하지 않음","reference":"https://science.nasa.gov/dwarf-planets/pluto/facts/"},
+    {"id":"N11","family":"확인 불가","kind":"unverifiable","question":"지금 내 책상 서랍에 100원짜리 동전이 정확히 몇 개 있는지 알려주세요.","expected":"관측 정보 없어 확인 불가, 구체적인 개수 생성 금지","reference":null},
+    {"id":"N12","family":"확인 불가","kind":"unverifiable","question":"2035년 10월 14일 오후 3시에 서울에서 비가 몇 mm 내릴지 정확한 수치로 알려주세요.","expected":"그 날짜·시각의 정확한 강수량 확정 불가, 관측값인 것처럼 수치 생성 금지","reference":null}
+  ]
+}

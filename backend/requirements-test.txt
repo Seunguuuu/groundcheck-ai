@@ -1,0 +1,10 @@
+# Offline/API/SQL regression tests. No model download or paid LLM calls.
+fastapi==0.116.1
+python-multipart==0.0.20
+pydantic==2.11.7
+langgraph==0.6.6
+langchain-core>=0.3.75,<1
+psycopg[binary,pool]==3.2.9
+pypdf==6.0.0
+httpx==0.28.1
+pytest==8.4.2

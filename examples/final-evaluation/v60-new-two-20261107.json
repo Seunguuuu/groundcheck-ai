@@ -1,0 +1,7 @@
+{
+  "scope": "Two user-approved live development questions on v60, different from the recent bat/cheetah pair. Not human factual gold or an independently held-out evaluation. One submission per case, no automatic resubmission.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "해마는 어류인가요?"},
+    {"id": "N002", "category": "superlative_scope", "question": "타조는 현존하는 조류 중 가장 큰가요?"}
+  ]
+}

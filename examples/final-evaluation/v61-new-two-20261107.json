@@ -1,0 +1,7 @@
+{
+  "scope": "Two user-approved live development questions on v61, different from earlier bat/cheetah and seahorse/ostrich pairs. No identical question found in the local examples/results search. Not human factual gold or an independent holdout. One submission per case, no automatic resubmission.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "도롱뇽은 양서류인가요?"},
+    {"id": "N002", "category": "superlative_scope", "question": "가니메데는 태양계에서 가장 큰 위성인가요?"}
+  ]
+}

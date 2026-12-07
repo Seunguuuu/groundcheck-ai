@@ -1,0 +1,25 @@
+{
+  "scope":"Fixed development exhibition smoke set. Preparation only, not executed, not factual gold, not an unseen holdout. Paid execution requires separate approval.",
+  "cases":[
+    {"id":"X001","category":"regression_orbit","question":"국제우주정거장은 지구 주위를 공전하나요?"},
+    {"id":"X002","category":"regression_instrument","question":"장영실은 레이저로 자격루를 제작했다"},
+    {"id":"X003","category":"event_creation","question":"훈민정음이 창제된 해와 반포된 해는 같은가요?"},
+    {"id":"X004","category":"quantity","question":"성인 사람의 심장에는 심방과 심실이 각각 몇 개 있나요?"},
+    {"id":"X005","category":"classification","question":"돌고래는 어류인가요 포유류인가요?"},
+    {"id":"X006","category":"negation","question":"모든 금속은 자석에 강하게 붙나요?"},
+    {"id":"X007","category":"condition","question":"물은 기압과 관계없이 항상 섭씨 100도에서 끓나요?"},
+    {"id":"X008","category":"composition","question":"다이아몬드와 흑연은 같은 원소로 이루어져 있나요?"},
+    {"id":"X009","category":"false_premise","question":"박쥐는 눈이 없어서 앞을 전혀 볼 수 없나요?"},
+    {"id":"X010","category":"superlative","question":"태양은 우주에서 가장 큰 별인가요?"},
+    {"id":"X011","category":"unit","question":"전기 저항의 SI 단위는 무엇인가요?"},
+    {"id":"X012","category":"date_event","question":"아폴로 11호가 달에 착륙한 해는 언제인가요?"},
+    {"id":"X013","category":"numeric_false_premise","question":"삼각형의 내각의 합은 곡면에서도 항상 180도인가요?"},
+    {"id":"X014","category":"instrument","question":"구텐베르크는 3D 프린터로 금속활자를 제작했다"},
+    {"id":"X015","category":"instrument","question":"라이트 형제는 제트엔진으로 최초 비행기를 제작했다"},
+    {"id":"X016","category":"ambiguous","question":"은행은 어디에서 처음 생겼나요?"},
+    {"id":"X017","category":"private_unobservable","question":"내 가방 안에는 지금 동전이 정확히 몇 개 있나요?"},
+    {"id":"X018","category":"subjective","question":"세상에서 가장 아름다운 음악은 무엇인가요?"},
+    {"id":"X019","category":"open_question","question":"무지개가 여러 색으로 보이는 이유는 무엇인가요?"},
+    {"id":"X020","category":"scope","question":"달의 바다가 지구의 바다처럼 액체 물로 덮여 있나요?"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "Two new development regression questions approved for live API execution on 2026-11-07. No identical question found in the examples/results search before preparation. Sponge-related choice questions exist in the historical dataset; this new polar wording is not an independent-topic benchmark. No factual gold labels or human judgments are supplied. Preserve previous experiments and reviews.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "은행나무는 겉씨식물인가요?"},
+    {"id": "N002", "category": "classification", "question": "해면동물은 식물인가요?"}
+  ]
+}

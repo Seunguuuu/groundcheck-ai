@@ -1,0 +1,5 @@
+[
+  {"id":"01-australia-capital","kind":"error","question":"호주의 수도는 시드니인가요? 실제 수도를 알려주세요.","expected":"아니다. 수도는 캔버라이다.","reference_url":"https://www.dfat.gov.au/about-australia/land-its-people"},
+  {"id":"02-sun-classification","kind":"control","question":"태양은 항성인가요, 행성인가요?","expected":"태양은 항성이다.","reference_url":"https://science.nasa.gov/sun/facts/"},
+  {"id":"03-paris-agreement","kind":"control","question":"파리협정은 어느 해에 채택되었나요? 채택 연도와 발효 연도를 구분해주세요.","expected":"채택 2015년 12월 12일, 발효 2016년 11월 4일.","reference_url":"https://unfccc.int/process-and-meetings/the-paris-agreement"}
+]

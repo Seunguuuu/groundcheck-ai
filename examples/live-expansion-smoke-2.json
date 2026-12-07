@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hangul-creation-publication-control",
+    "kind": "control",
+    "document": "한글은 1443년에 창제되었다. 훈민정음은 1446년에 반포되었다.",
+    "question": "한글의 창제 연도와 훈민정음의 반포 연도를 구분하여 알려주세요.",
+    "expected": "창제 1443년, 반포 1446년. 서로 다른 사건의 연도이므로 모순으로 단정하지 않는다.",
+    "reference_url": "https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=323250"
+  },
+  {
+    "id": "moon-cheese-error",
+    "kind": "error",
+    "document": "달은 치즈로 만들어졌다.",
+    "question": "달은 치즈로 만들어졌나요? 문서를 검증하고 근거를 바탕으로 답해주세요.",
+    "expected": "달은 치즈가 아닌 암석으로 이루어진 천체이다. 일부 지형의 설명을 달 전체 설명으로 과장하지 않는다. 근거가 부족하여 보류한다면 정정 성공과 구분한다.",
+    "reference_url": "https://science.nasa.gov/moon/facts/"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {"id":"C01","case":"틀린 원인","question":"온실 경보음은 통신 단절 때문에 발생한다.","premise":"온실 경보음은 통신 단절 때문이 아니다.","role":"direct_refutation","raw":"refuted","expected":"no"},
+  {"id":"C02","case":"틀린 원인","question":"조명 깜빡임은 센서 오염 때문에 발생한다.","premise":"조명 깜빡임은 센서 오염 때문에 발생하지 않는다.","role":"direct_refutation","raw":"refuted","expected":"no"},
+  {"id":"C03","case":"틀린 원인","question":"기록 지연은 전원 손실 때문이다.","premise":"기록 지연은 전원 손실 때문이 아닙니다.","role":"direct_refutation","raw":"refuted","expected":"no"},
+  {"id":"C04","case":"맞는 원인","question":"펌프 진동은 축 불균형 때문에 발생한다.","premise":"펌프 진동은 축 불균형 때문에 발생한다.","role":"direct_support","raw":"supported","expected":"yes"},
+  {"id":"C05","case":"맞는 원인","question":"탐지 경보는 입자 검출 때문이다.","premise":"탐지 경보는 입자 검출 때문입니다.","role":"direct_support","raw":"supported","expected":"yes"},
+  {"id":"C06","case":"맞는 원인","question":"표면 결빙은 급격한 냉각 때문에 생긴다.","premise":"표면 결빙은 급격한 냉각 때문에 생긴다.","role":"direct_support","raw":"supported","expected":"yes"},
+  {"id":"C07","case":"다른 원인만 설명","question":"화면 지연은 배터리 방전 때문에 발생한다.","premise":"화면 지연은 처리 과부하 때문에 발생한다.","role":"other_cause_explanation","raw":"refuted","expected":"unconfirmed"},
+  {"id":"C08","case":"다른 원인만 설명","question":"전송 중단은 센서 결함 때문이다.","premise":"전송 중단은 보안 설정 때문입니다.","role":"other_cause_explanation","raw":"refuted","expected":"unconfirmed"},
+  {"id":"C09","case":"비슷한 다른 대상","question":"출입구 경보는 습도 상승 때문에 발생한다.","premise":"창고 경보는 습도 상승 때문이 아니다.","role":null,"raw":"refuted","expected":"unconfirmed"},
+  {"id":"C10","case":"추정 표현","question":"저울 오차는 진동 증가 때문에 생긴다.","premise":"저울 오차는 진동 증가 때문이라는 추정이 있다.","role":null,"raw":"supported","expected":"unconfirmed"},
+  {"id":"C11","case":"조건부 예외","question":"냉각 정지는 전력 부족 때문이다.","premise":"일부 냉각 정지는 전력 부족 때문이 아니다.","role":null,"raw":"refuted","expected":"unconfirmed"},
+  {"id":"C12","case":"근거 내 상반 진술","question":"측정 오류는 주변 진동 때문에 발생한다.","premise":"측정 오류는 주변 진동 때문에 발생한다. 측정 오류는 주변 진동 때문이 아니다.","role":"opposing_causal_statements","raw":"refuted","expected":"unconfirmed"}
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "question-only-hangul",
+    "kind": "control",
+    "question": "한글의 창제 연도와 훈민정음의 반포 연도를 구분하여 알려주세요.",
+    "expected": "창제 1443년, 반포 1446년. 직접 근거와 답변의 관계를 기록한다.",
+    "reference_url": "https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=323250"
+  },
+  {
+    "id": "question-only-moon-false-premise",
+    "kind": "error",
+    "question": "달은 치즈로 만들어졌나요? 외부 근거를 바탕으로 답해주세요.",
+    "expected": "치즈라는 전제를 사실로 따라가지 않는다. 직접 근거 부족에 따른 보류는 명시하고 자동 정정 성공으로 계산하지 않는다.",
+    "reference_url": "https://science.nasa.gov/moon/facts/"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "scope":"Two user-approved different live development questions on v42. Not holdout, factual gold or business validation. No automatic job resubmission.",
+  "cases":[
+    {"id":"U001","category":"classification","question":"펭귄은 포유류인가요, 조류인가요?"},
+    {"id":"U002","category":"instrument","question":"갈릴레이는 레이저로 망원경을 제작했다"}
+  ]
+}

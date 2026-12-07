@@ -1,0 +1,7 @@
+{
+  "scope": "Two user-approved live development regression questions on v51, different from the previous whale/Venus pair. Not human factual gold or a blind holdout. One submission per case, no automatic resubmission.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "박쥐는 조류인가요?"},
+    {"id": "N002", "category": "speed_comparison", "question": "치타는 육상 동물 중 가장 빠른가요?"}
+  ]
+}

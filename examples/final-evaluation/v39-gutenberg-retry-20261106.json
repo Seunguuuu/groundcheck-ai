@@ -1,0 +1,4 @@
+{
+  "scope":"User explicitly approved one additional execution of interrupted D002. Preserve original interrupted UUID and result. No automatic resubmission or other questions.",
+  "cases":[{"id":"D002R1","category":"instrument","question":"구텐베르크는 레이저로 금속활자를 제작했다"}]
+}

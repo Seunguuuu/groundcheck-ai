@@ -1,0 +1,6 @@
+# Refresh application files over the existing local runtime, without changing dependencies.
+ARG RUNTIME_IMAGE=groundcheckai-api:local-runtime-base
+FROM ${RUNTIME_IMAGE}
+WORKDIR /app
+COPY app ./app
+COPY scripts ./scripts

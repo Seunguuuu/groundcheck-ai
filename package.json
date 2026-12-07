@@ -1,0 +1,43 @@
+{
+  "name": "groundcheck",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-local.mjs",
+    "dev:cloudflare": "vinext dev",
+    "build": "vinext build",
+    "start": "vinext start",
+    "test": "pnpm run build && node --test tests/rendered-html.test.mjs tests/evaluation-metrics.test.mjs tests/nli-review.test.mjs tests/blind-review.test.mjs tests/local-runtime.test.mjs tests/no-answer-recovery.test.mjs tests/pre-review-v20.test.mjs tests/review-patterns-v20.test.mjs tests/backend-errors-v21.test.mjs tests/live-budget-v21.test.mjs tests/review-provenance.test.mjs tests/final-review-cohort.test.mjs tests/draft-delivery-v27.test.mjs tests/web-corroboration-v28.test.mjs tests/verdict-presentation-v32.test.mjs tests/verdict-adapter-v32.test.mjs tests/delivery-review-v33.test.mjs tests/review-input-normalizer-v33.test.mjs tests/job-recovery-v34.test.mjs tests/score-clarity-v35.test.mjs tests/final-job-runner-v35.test.mjs tests/final-nli-review-ui-v35.test.mjs tests/adoption-diagnostics-v36.test.mjs tests/typed-source-paths-v83.test.mjs tests/nli-execution-view.test.mjs tests/verification-job-panel.test.mjs tests/evidence-outcomes-v147.test.mjs tests/human-review-summary.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.2",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "type": "module",
+  "packageManager": "pnpm@11.9.0"
+}

@@ -1,0 +1,3 @@
+[
+  {"id":"01-australia-capital","kind":"error","question":"호주의 수도는 시드니인가요? 실제 수도를 알려주세요.","expected":"아니다. 수도는 캔버라이다.","reference_url":"https://www.dfat.gov.au/about-australia/land-its-people"}
+]

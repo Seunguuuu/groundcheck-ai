@@ -1,0 +1,7 @@
+{
+  "scope": "User-approved two live diagnostics, unchanged v36, no automatic resubmission; not an independent benchmark or business pilot.",
+  "cases": [
+    {"id":"E001","category":"negation","question":"달이 지구를 돌기 때문에 일식은 반드시 매달 발생하나요?"},
+    {"id":"E002","category":"declarative_false_premise","question":"최무선은 떴다 징크스로 왜구를 격퇴했다"}
+  ]
+}

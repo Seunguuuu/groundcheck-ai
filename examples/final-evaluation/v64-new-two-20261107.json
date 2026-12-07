@@ -1,0 +1,7 @@
+{
+  "scope": "Two new development regression questions approved for live API execution on 2026-11-07. No identical question was found in the local examples/results search. No human judgments or factual gold labels are supplied. Preserve previous results and reviews.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "오리너구리는 포유류인가요?"},
+    {"id": "N002", "category": "classification", "question": "고래상어는 포유류인가요?"}
+  ]
+}

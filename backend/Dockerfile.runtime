@@ -1,0 +1,7 @@
+# Incremental code-only image. Use only when both requirements files match the
+# supplied local image (verify SHA256 before building). Full installs: Dockerfile.
+ARG RUNTIME_BASE
+FROM ${RUNTIME_BASE}
+WORKDIR /app
+COPY app ./app
+COPY scripts ./scripts

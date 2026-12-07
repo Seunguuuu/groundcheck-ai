@@ -1,0 +1,55 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: groundcheck
+      POSTGRES_USER: groundcheck
+      POSTGRES_PASSWORD: groundcheck
+    ports:
+      - "5432:5432"
+    volumes:
+      - groundcheck_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U groundcheck -d groundcheck"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql://groundcheck:groundcheck@db:5432/groundcheck
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+      TAVILY_ENABLED: ${TAVILY_ENABLED:-true}
+      TAVILY_SEARCH_DEPTH: ${TAVILY_SEARCH_DEPTH:-basic}
+      TAVILY_MAX_PAGES: ${TAVILY_MAX_PAGES:-3}
+      SOURCE_POLICY_MODE: ${SOURCE_POLICY_MODE:-balanced}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4.1-mini}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash}
+      NLI_MODE: ${NLI_MODE:-transformers}
+      NLI_AUTO_SUPPORT_MIN_CONFIDENCE: ${NLI_AUTO_SUPPORT_MIN_CONFIDENCE:-0.78}
+      QUESTION_SEARCH_TOP_K_PER_SOURCE: ${QUESTION_SEARCH_TOP_K_PER_SOURCE:-3}
+      NLI_MODEL: ${NLI_MODEL:-MoritzLaurer/mDeBERTa-v3-base-mnli-xnli}
+      EVIDENCE_MIN_SCORE: ${EVIDENCE_MIN_SCORE:-0.08}
+      WEB_VALIDATION_ENABLED: ${WEB_VALIDATION_ENABLED:-true}
+      WEB_VALIDATION_TOP_K: ${WEB_VALIDATION_TOP_K:-3}
+      EXTERNAL_SOURCES: ${EXTERNAL_SOURCES:-wikipedia,government,academic,news,nasa,korean_language,europe_pmc}
+      SPECIALIZED_REFERENCE_ENABLED: ${SPECIALIZED_REFERENCE_ENABLED:-false}
+      SOURCE_VALIDATION_MAX_CLAIMS: ${SOURCE_VALIDATION_MAX_CLAIMS:-5}
+      SOURCE_REJECTION_CONFIDENCE: ${SOURCE_REJECTION_CONFIDENCE:-0.75}
+      USE_POSTGRES_CHECKPOINTER: ${USE_POSTGRES_CHECKPOINTER:-false}
+      HF_HOME: /models/huggingface
+    ports:
+      - "8000:8000"
+    volumes:
+      - huggingface_models:/models/huggingface
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  groundcheck_data:
+  huggingface_models:

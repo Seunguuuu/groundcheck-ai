@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GroundCheck · 사람 B 100건 검수</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5fa;color:#18213a;font:16px/1.7 system-ui,sans-serif}main{max-width:1050px;margin:32px auto;padding:0 22px}h1{font-size:30px}h2{font-size:23px}small,.muted{color:#59657b}.card{background:white;border:1px solid #dce1ec;border-radius:18px;padding:24px;margin:18px 0}.notice{background:#edf3ff;border-left:4px solid #4264c6;padding:16px}.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center}button,select,input,textarea{font:inherit;border:1px solid #bcc6d8;border-radius:8px;padding:9px 12px;max-width:100%}button{cursor:pointer;background:#fff}button.primary{background:#244a99;color:white}button:disabled{opacity:.45;cursor:default}label{display:block;margin:12px 0}input[type=text],textarea{width:100%}textarea{min-height:90px}blockquote{white-space:pre-wrap;background:#f7f9fd;margin:12px 0;padding:16px;border-left:3px solid #9badcf;overflow-wrap:anywhere}details{margin:16px 0}summary{cursor:pointer}#message{min-height:24px;color:#245c4b}progress{width:220px}a{color:#244a99}#error{color:#9a2525}footer{padding:24px 0;color:#59657b;font-size:14px}
+</style></head><body><main><p class="muted">GROUNDCHECK · HUMAN REVIEW B · NO API CALLS</p>
+<h1>사람 B · 고정 답변 100건 검수</h1><p class="notice">질문·당시 답변·저장 근거를 보고 직접 평가하세요. A의 판정·시스템 점수는 이 파일에 포함하지 않았습니다. 이미 확인한 사실 여부와 질문에 답했는지는 구분합니다. 사람 B의 실제 입력만 B 평가로 집계합니다.</p>
+<div class="card"><strong>자료 범위: 복구 반영 혼합 버전 100건</strong><p>2026-10-26까지의 여러 버전 결과를 합친 기존 평가 자료입니다. 최신 v77의 100건 결과가 아닙니다. A와 동일한 답변·근거를 고정했으며 API를 재호출하지 않습니다.</p>
+<p>이번 검수는 <b>답변 적절성·질문 충족 여부</b> 평가입니다. NLI 지지·모순·중립 비교 쌍 검수가 아니므로 사람–NLI 일치율로 발표하지 마세요. 보조 답변 유형은 평가 대상 구분을 위해 표시하므로 완전 블라인드 시험도 아닙니다.</p>
+<label>B 이름 또는 식별자<input id="reviewer" type="text" maxlength="100" autocomplete="off" placeholder="B를 실제로 검수하는 사람의 이름 또는 별도 식별자"></label>
+<label>이 자료의 A·AI 판정을 미리 보았나요?<select id="exposure"><option value="unknown">미선택 / 확인 필요</option><option value="not_seen">보지 않았고 별도로 판단합니다</option><option value="seen">보았거나 함께 논의한 적이 있습니다</option></select></label>
+<p class="muted">미리 보았어도 검수할 수 있지만 독립 블라인드 검수로 집계하지 않습니다. 브라우저 저장은 SQL DB 저장이 아닙니다. 백업 JSON은 하나의 파일에 전체 100건의 진행 상태를 담습니다.</p>
+<div class="toolbar"><button id="backup" class="primary">검수 JSON 백업 1개 내려받기</button><label>이 B 검수의 백업 이어하기<input id="restore" type="file" accept=".json,application/json"></label><button id="finish">작성 완료 100건 최종 확정</button></div><p id="message" role="status"></p><p id="error" role="alert"></p>
+<details><summary>검수 기준</summary><p>적절: 질문 조건을 지키며 확인한 근거와 일치하고 단정·불확실성을 과장하지 않는 답변. 부적절: 잘못된 내용·범위 확대·사건 혼동·근거 없는 단정이 남은 답변. 확인 불가: 제공된 근거만으로 판단할 수 없는 답변입니다. 저장 근거 자체의 진실성은 별도 확인이 필요합니다.</p><p>질문 충족: 요구한 내용에 답했는지를 평가합니다. 관련 사실을 말해도 원래 질문에는 답하지 못할 수 있습니다. 근거와 일치 여부를 객관적 사실 정확도와 동일하게 취급하지 마세요. 필요한 경우 원문 링크를 열되 A나 AI 판정을 참고하지 마세요.</p></details></div>
+<div class="card"><div class="toolbar"><button id="previous">이전</button><label>문항 이동<select id="jump"></select></label><button id="next">다음</button><button id="unreviewed">다음 미작성</button><progress id="progress" max="100" value="0"></progress><span id="count"></span></div></div>
+<article class="card"><h2 id="question"></h2><p id="kind" class="notice"></p><small id="fingerprint"></small><h3>검수할 당시 답변</h3><blockquote id="answer"></blockquote><details><summary id="sources-title"></summary><div id="sources"></div></details>
+<fieldset id="fields"><legend>B의 직접 판정</legend><label>답변 적절성<select id="adequacy"><option value="">선택하세요</option><option value="appropriate">적절</option><option value="inappropriate">부적절</option><option value="unverifiable">확인 불가</option></select></label>
+<label>질문 충족 여부<select id="coverage"><option value="">선택하세요</option><option value="full">충족</option><option value="partial">부분 충족</option><option value="missing">미충족</option></select></label><label>이유·확인한 한계 (선택)<textarea id="reason" maxlength="3000"></textarea></label></fieldset></article>
+<footer>입력 자동 저장 · 답변 재생성 없음 · 사람 B와 AI 평가는 별개 · A 기록 덮어쓰기 없음<br>자료 식별자: <span id="dataset"></span></footer></main>
+<script id="packet" type="application/json">__REVIEW_PACKET__</script><script>
+'use strict';
+const packet=JSON.parse(document.getElementById('packet').textContent),cases=packet.cases;
+const key='groundcheck-human-B-'+packet.datasetSha256,$=id=>document.getElementById(id);
+const allowedA=['','appropriate','inappropriate','unverifiable'],allowedC=['','full','partial','missing'];
+let index=0,state={schema:'groundcheck-independent-answer-review-v1',reviewer:'B',reviewerType:'human',
+ datasetId:packet.datasetId,datasetSha256:packet.datasetSha256,reviewerIdentity:'',priorLabelExposure:'unknown',status:'in_progress',decisions:{}};
+function complete(d){return d&&allowedA.slice(1).includes(d.adequacy)&&allowedC.slice(1).includes(d.coverage)}
+function validate(value){
+ if(!value||value.schema!==state.schema||value.reviewer!=='B'||value.reviewerType!=='human'||value.datasetSha256!==packet.datasetSha256||value.datasetId!==packet.datasetId)throw Error('다른 검수자·다른 답변 버전의 파일입니다. A 검수 파일을 B로 복사하지 마세요.');
+ if(typeof value.reviewerIdentity!=='string'||value.reviewerIdentity.length>100||!['unknown','not_seen','seen'].includes(value.priorLabelExposure)||!['in_progress','confirmed'].includes(value.status)||!value.decisions||Array.isArray(value.decisions)||typeof value.decisions!=='object')throw Error('B 검수 형식이 올바르지 않습니다.');
+ for(const [id,d]of Object.entries(value.decisions)){const row=cases.find(c=>c.id===id);if(!row||!d||d.fingerprint!==row.fingerprint||!allowedA.includes(d.adequacy)||!allowedC.includes(d.coverage)||typeof d.reason!=='string'||d.reason.length>3000||typeof d.reviewedAt!=='string'||!Number.isFinite(Date.parse(d.reviewedAt)))throw Error('문항·입력 지문·B 판정 형식이 일치하지 않습니다.');}
+ if(value.status==='confirmed'&&(!value.reviewerIdentity.trim()||value.priorLabelExposure==='unknown'||cases.some(c=>!complete(value.decisions[c.id]))||typeof value.confirmedAt!=='string'||!Number.isFinite(Date.parse(value.confirmedAt))))throw Error('확정 조건이 충족되지 않았습니다.');
+ return value;
+}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));$('message').textContent='이 브라우저에 B 입력 자동 저장됨 · JSON 백업도 내려받으세요.'}catch{$('error').textContent='브라우저 저장 실패. 페이지를 닫기 전에 JSON을 내려받으세요.'}}
+function download(){const blob=new Blob([JSON.stringify({...state,caseCount:cases.length},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='GroundCheck_B_100건_검수.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function render(){const row=cases[index],d=state.decisions[row.id]||{adequacy:'',coverage:'',reason:''},locked=state.status==='confirmed';
+ $('question').textContent=(index+1)+'. '+row.question;$('answer').textContent=row.answer;$('fingerprint').textContent=row.id+' · 입력 지문 '+row.fingerprint.slice(0,16);
+ $('kind').textContent=row.deliveredKind==='unverified_draft'?'미검증 보조 답변 · NLI 검증 완료 답변이 아닙니다. 답변 수준에서만 평가하세요.':'기존 검증 경로에서 제공된 답변 · 시스템 최종 판정은 숨깁니다.';
+ $('sources-title').textContent='동일하게 제공된 저장 근거 '+row.evidence.length+'개 보기';$('sources').replaceChildren();
+ for(const e of row.evidence){const block=document.createElement('blockquote');block.textContent=e.text;$('sources').append(block);const small=document.createElement('small');small.textContent=e.source;$('sources').append(small);try{const u=new URL(e.url);if(['http:','https:'].includes(u.protocol)){const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' 출처 원문 열기 ↗';$('sources').append(a)}}catch{}}
+ $('adequacy').value=d.adequacy;$('coverage').value=d.coverage;$('reason').value=d.reason;$('fields').disabled=locked;
+ $('reviewer').value=state.reviewerIdentity;$('exposure').value=state.priorLabelExposure;$('reviewer').disabled=locked;$('exposure').disabled=locked;
+ $('jump').replaceChildren();cases.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=c.id+(complete(state.decisions[c.id])?' · 작성 완료':' · 미작성');$('jump').append(o)});$('jump').value=index;
+ const n=cases.filter(c=>complete(state.decisions[c.id])).length;$('progress').value=n;$('count').textContent='작성 '+n+'/100'+(locked?' · 최종 확정':' · 미확정');
+ $('previous').disabled=index===0;$('next').disabled=index===99;$('finish').disabled=locked||n!==100||!state.reviewerIdentity.trim()||state.priorLabelExposure==='unknown';$('dataset').textContent=packet.datasetId+' · '+packet.datasetSha256.slice(0,16);
+}
+try{const raw=localStorage.getItem(key);if(raw)state=validate(JSON.parse(raw))}catch(e){$('error').textContent='저장본 복원 실패: '+e.message+' 백업 파일로 이어하세요.'}
+for(const id of ['adequacy','coverage','reason'])$(id).addEventListener(id==='reason'?'input':'change',()=>{if(state.status==='confirmed')return;const row=cases[index];state.decisions[row.id]={fingerprint:row.fingerprint,adequacy:$('adequacy').value,coverage:$('coverage').value,reason:$('reason').value,reviewedAt:new Date().toISOString()};save();if(id!=='reason')render()});
+for(const id of ['reviewer','exposure'])$(id).addEventListener(id==='reviewer'?'input':'change',()=>{if(state.status==='confirmed')return;state.reviewerIdentity=$('reviewer').value;state.priorLabelExposure=$('exposure').value;save();$('finish').disabled=cases.some(c=>!complete(state.decisions[c.id]))||!state.reviewerIdentity.trim()||state.priorLabelExposure==='unknown'});
+$('previous').onclick=()=>{if(index>0){index--;render()}};$('next').onclick=()=>{if(index<99){index++;render()}};$('jump').onchange=()=>{index=Number($('jump').value);render()};
+$('unreviewed').onclick=()=>{for(let n=1;n<=cases.length;n++){const next=(index+n)%cases.length;if(!complete(state.decisions[cases[next].id])){index=next;render();return}}};
+$('backup').onclick=download;$('finish').onclick=()=>{if($('finish').disabled)return;if(!confirm('B가 직접 작성한 100건을 확정합니다. 이후 수정은 잠기며 A·AI의 판정은 복사하지 않습니다. 확정할까요?'))return;state.status='confirmed';state.confirmedAt=new Date().toISOString();validate(state);save();render();download()};
+$('restore').onchange=async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;try{if(file.size>2000000)throw Error('백업 파일은 2MB 이하만 가능합니다.');const value=validate(JSON.parse(await file.text()));if(Object.keys(state.decisions).length&&!confirm('현재 B 입력을 선택한 백업으로 바꿉니다. 현재 JSON을 먼저 백업했나요?'))return;state=value;index=Math.max(0,cases.findIndex(c=>!complete(state.decisions[c.id])));save();render()}catch(err){$('error').textContent=err.message}};
+render();
+</script></body></html>

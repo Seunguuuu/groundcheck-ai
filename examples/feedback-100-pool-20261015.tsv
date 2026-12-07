@@ -1,0 +1,120 @@
+event|league_nations|normal|국제연맹은 어느 해에 공식 출범했나요?|1920년|유엔 제네바 국제연맹 기록
+event|who_founding|false_premise|세계보건기구는 1945년에 출범했다는 설명이 맞나요?|1948년 출범으로 구분|WHO 공식 역사
+event|unicef_founding|normal|유니세프가 설립된 해는 언제인가요?|1946년|UNICEF 공식 역사
+event|wto_launch|false_premise|세계무역기구 WTO는 1985년에 출범했나요?|1995년 출범|WTO 공식 연혁
+event|euro_cash|normal|유로 지폐와 주화가 처음 유통된 해를 알려주세요.|2002년, 비현금 도입과 구분|ECB 유로 역사
+event|german_reunification|false_premise|독일 통일은 베를린 장벽이 무너진 1989년에 완료됐나요?|독일 통일은 1990년, 장벽 붕괴와 구분|독일 연방정부 역사
+event|suez_opening|normal|수에즈 운하가 처음 개통한 해는 언제인가요?|1869년|수에즈운하청 역사
+event|panama_opening|false_premise|파나마 운하는 2014년에 처음 개통했나요?|1914년 최초 개통|파나마운하청 역사
+event|channel_tunnel|normal|영국과 프랑스를 잇는 채널 터널은 어느 해에 개통했나요?|1994년|Getlink 공식 연혁
+event|chernobyl|false_premise|체르노빌 원전 사고는 1996년에 발생했나요?|1986년|IAEA 체르노빌 자료
+event|vesuvius|normal|폼페이를 매몰시킨 유명한 베수비오 화산 분화는 서기 몇 년인가요?|서기 79년|폼페이 고고학공원 공식 자료
+event|magna_carta|false_premise|마그나 카르타가 처음 승인된 해는 1512년인가요?|1215년|영국 의회 마그나 카르타 자료
+event|us_declaration|normal|미국 독립선언이 채택된 연도는 언제인가요?|1776년|미국 국립문서기록관리청
+event|bastille|false_premise|바스티유 감옥 습격은 1799년에 일어났나요?|1789년|프랑스 공공 역사 자료
+event|sputnik|normal|스푸트니크 1호가 발사된 해는 언제인가요?|1957년|NASA 스푸트니크 역사
+event|wright_flight|false_premise|라이트 형제의 동력 비행 성공은 1913년이 맞나요?|1903년|스미스소니언 항공우주박물관
+event|nobel_first|normal|노벨상이 처음 수여된 해는 언제인가요?|1901년|노벨재단 공식 역사
+event|titanic|false_premise|타이타닉호는 1922년에 침몰했나요?|1912년|영국 국립해양박물관
+event|hubble_law_history|normal|에드윈 허블이 은하 거리와 후퇴 속도의 관계를 발표한 해는 언제인가요?|1929년, 우주망원경 발사와 별개|NASA 허블 법칙 역사
+event|human_genome|false_premise|인간게놈프로젝트의 완료 선언은 1993년인가요?|2003년, 착수 시점과 구분|미국 NHGRI 공식 역사
+event|world_wide_web|normal|팀 버너스리가 CERN에서 월드 와이드 웹을 제안한 해는 언제인가요?|1989년|CERN 웹의 탄생
+event|gutenberg_bible|normal|구텐베르크 성서 인쇄는 일반적으로 어느 무렵으로 보나요?|1450년대 중반, 흔히 1455년경|미국 의회도서관·영국도서관
+event|korea_oecd|false_premise|대한민국은 1986년에 OECD에 가입했나요?|1996년|OECD 대한민국 가입 기록
+event|korea_imf|normal|대한민국이 IMF 회원국으로 가입한 해는 언제인가요?|1955년|IMF 회원국 가입 기록
+event|olympic_winter_first|false_premise|최초 동계 올림픽은 1934년에 열렸나요?|1924년 샤모니|IOC 공식 올림픽 기록
+event|unesco_convention|normal|세계유산협약이 채택된 해는 언제인가요?|1972년|UNESCO 세계유산협약
+event|montreal_protocol|false_premise|몬트리올 의정서는 1997년에 채택됐나요?|1987년, 교토의정서와 구분|UNEP 오존 사무국
+event|rosetta_landing|normal|로제타 임무의 필레가 혜성에 착륙한 해는 언제인가요?|2014년|ESA 로제타 임무
+event|first_email|normal|레이 톰린슨이 네트워크 이메일을 보낸 시기로 알려진 해는 언제인가요?|1971년|컴퓨터역사박물관
+event|first_rail_japan|false_premise|일본 최초 철도 개통은 1922년인가요?|1872년 신바시·요코하마 구간|일본 철도박물관 공식 역사
+number|chess_board|normal|표준 체스판의 칸은 모두 몇 개인가요?|64칸|FIDE 체스 규칙
+number|go_board|false_premise|표준 19줄 바둑판의 교차점은 400개인가요?|361개|한국기원 바둑 규칙
+number|janggi_board|normal|장기판의 가로 9줄 세로 10줄 교차점은 몇 개인가요?|90개|대한장기협회 규칙
+number|cube_vertices|false_premise|정육면체의 꼭짓점은 6개인가요?|8개, 면 개수와 구분|공공 수학 교육 자료
+number|tetrahedron_faces|normal|정사면체의 면은 몇 개인가요?|4개|공공 수학 교육 자료
+number|dozen|false_premise|물건을 세는 단위인 한 다스는 10개인가요?|12개|국립국어원 표준국어대사전
+number|gross|normal|개수를 세는 단위인 1그로스는 몇 개인가요?|144개|국립국어원 표준국어대사전
+number|nautical_mile|false_premise|국제해리 1해리는 정확히 1000미터인가요?|1852미터|BIPM·국제수로기구
+number|knot|normal|속력 1노트는 시간당 몇 해리인가요?|시간당 1해리|국제수로기구
+number|us_gallon|false_premise|미국 액량 갤런 1갤런은 정확히 5리터인가요?|약 3.785411784리터, 영국 갤런과 구분|NIST 단위 환산
+number|avoirdupois_ounce|normal|상용 온스 1온스는 약 몇 그램인가요?|약 28.3495그램, 트로이 온스와 구분|NIST 단위 환산
+number|nano_prefix|false_premise|접두어 나노는 10의 마이너스 6제곱을 뜻하나요?|10의 마이너스 9제곱|BIPM SI 접두어
+number|gibibyte|normal|1기비바이트 GiB는 정확히 몇 바이트인가요?|1073741824바이트|NIST 이진 접두어
+number|midi_channels|false_premise|MIDI 1.0에서 한 포트의 기본 채널 수는 32개인가요?|16개|MIDI Association 사양
+number|ascii_bits|normal|원래 ASCII 문자 집합은 몇 비트 코드인가요?|7비트|컴퓨터역사박물관·표준 문서
+number|ipv6_bits|false_premise|IPv6 주소 길이는 64비트인가요?|128비트|IETF RFC 4291
+number|rgb24_colors|normal|각 채널이 8비트인 RGB 색상은 최대 몇 가지인가요?|16777216가지|W3C 색상 규격과 조합 계산
+number|octave_semitones|false_premise|12평균율에서 한 옥타브는 10반음인가요?|12반음|공공 음악 교육 자료
+number|violin_strings|normal|일반적인 현대 바이올린의 현은 몇 개인가요?|4개|공공 악기박물관
+number|fiba_court|false_premise|FIBA 정규 농구 코트는 길이 30미터 폭 20미터인가요?|28미터와 15미터|FIBA 공식 농구 규칙
+number|volleyball_players|normal|실내 6인제 배구에서 한 팀이 코트에 내보내는 선수는 몇 명인가요?|6명|FIVB 공식 규칙
+number|table_tennis_game|false_premise|현행 일반 탁구 게임은 듀스가 없으면 21점 선취로 끝나나요?|11점, 2점 차 승리 조건|ITTF 공식 규칙
+number|marathon_distance|normal|공식 마라톤의 거리는 몇 킬로미터인가요?|42.195킬로미터|World Athletics 규칙
+number|chess_pieces|false_premise|표준 체스 시작 시 한쪽의 말은 18개인가요?|16개|FIDE 체스 규칙
+number|dice_opposite|normal|표준 주사위에서 마주 보는 두 면의 눈 합은 얼마인가요?|7|공공 수학 교육 자료
+number|olympic_pool|false_premise|올림픽 경영용 긴 수영장의 길이는 25미터인가요?|50미터|World Aquatics 시설 규칙
+number|international_inch|normal|국제인치 1인치는 정확히 몇 밀리미터인가요?|25.4밀리미터|NIST 단위 환산
+number|roman_L|false_premise|로마 숫자 L은 100을 뜻하나요?|50|공공 수학 교육 자료
+number|hex_digit|normal|16진수에서 A 한 자릿값은 십진수로 얼마인가요?|10|공공 컴퓨터 교육 자료
+number|zip_postal_korea|false_premise|현재 대한민국의 도로명주소 우편번호는 6자리인가요?|5자리|우정사업본부 우편번호 안내
+negation|camel_hump|false_premise|낙타의 혹에는 지방이 아니라 물이 그대로 저장되어 있나요?|혹은 지방을 저장, 물 저장고라는 전제 정정|스미스소니언 동물원
+negation|goldfish_memory|false_premise|금붕어의 기억은 언제나 3초를 넘지 못하나요?|3초만 기억한다는 단정 거부|대학·공공 수족관 행동 연구
+negation|ostrich_sand|false_premise|타조는 위험하면 머리를 모래에 묻고 숨는 동물인가요?|머리를 묻어 숨는다는 통념 정정|샌디에이고 동물원
+negation|lightning_repeat|false_premise|번개는 같은 장소에 절대로 두 번 떨어지지 않나요?|같은 장소에 반복될 수 있음|미국 NOAA 번개 안전 자료
+negation|north_star_brightest|false_premise|북극성은 밤하늘에서 가장 밝은 별인가요?|가장 밝은 밤하늘 별이라는 단정 거부, 시리우스와 구분|NASA 천문 교육
+negation|seasons_distance|false_premise|지구의 계절은 태양과의 거리 차이만으로 생기나요?|주된 원인은 자전축 기울기|NASA 계절 교육
+negation|ant_arachnid|false_premise|개미는 곤충이 아니라 거미류인가요?|개미는 곤충|스미스소니언 자연사박물관
+negation|shark_bone|false_premise|상어의 골격은 연골이 아니라 사람처럼 주로 단단한 뼈인가요?|상어의 골격은 연골 중심|NOAA 상어 자료
+negation|coral_plant|false_premise|산호는 동물이 아니라 식물인가요?|산호는 동물|NOAA 산호 자료
+negation|mushroom_plant|false_premise|버섯은 광합성하는 식물로 분류되나요?|균류, 식물로 분류하지 않음|공공 자연사박물관
+negation|peanut_tree|false_premise|땅콩 열매는 호두처럼 큰 나무의 가지에서 자라나요?|땅속에서 발달하는 콩과 식물의 열매|미국 농무부·대학 농업 자료
+negation|pineapple_tree|false_premise|파인애플은 야자수 같은 나무에 매달려 열리나요?|초본식물에서 자람|공공 식물원 자료
+negation|silk_source|normal|천연 누에고치 실크는 식물성 섬유가 아닌가요?|동물성 섬유|국립농업과학원 양잠 자료
+negation|wool_source|false_premise|양모는 양의 털이 아니라 목화에서 얻는 섬유인가요?|양의 털에서 얻음|공공 섬유박물관
+negation|glass_solid|false_premise|상온의 창유리는 일반 액체처럼 계속 흐르는 액체인가요?|비정질 고체로 설명, 오래된 유리 통념과 구분|코닝 유리박물관
+negation|magnet_all_metals|false_premise|모든 금속은 철처럼 자석에 강하게 붙나요?|모든 금속이 강자성인 것은 아님|공공 과학관 자성 자료
+negation|oxygen_burns|false_premise|산소는 다른 물질의 연소를 돕는 것이 아니라 그 자체가 연료인가요?|보통 연소를 돕는 산화제로 구분|공공 소방·화학 교육 자료
+negation|carbon_dioxide_air|normal|이산화탄소는 대기 중에 전혀 존재하지 않는 기체인가요?|대기에 존재함|NOAA 대기 자료
+negation|desert_hot|false_premise|사막은 정의상 항상 더운 지역만을 뜻하나요?|강수 부족 기준, 한랭 사막 존재|미국 지질조사국·공공 지리 자료
+negation|iceberg_salt|false_premise|빙산은 바닷물이 얼어 생긴 짠 얼음만으로 이루어지나요?|빙하에서 떨어진 담수 얼음과 해빙 구분|NSIDC 빙권 자료
+negation|tsunami_wind|false_premise|쓰나미는 주로 바람이 강하게 불어서 생기는 보통 파도인가요?|해저 지진 등 물의 급격한 변위와 구분|NOAA 쓰나미 자료
+negation|eclipse_every_month|false_premise|달이 지구를 돌기 때문에 일식은 반드시 매달 발생하나요?|궤도면 기울기로 매달 발생하지 않음|NASA 일식 자료
+negation|space_sound|false_premise|소리는 매질 없이 우주의 완전한 진공에서도 그대로 전달되나요?|기계적 소리는 매질 필요|공공 과학관 물리 자료
+negation|satellites_gravity|false_premise|인공위성이 궤도에 떠 있는 것은 그곳에 중력이 전혀 없기 때문인가요?|중력이 작용하는 궤도 운동|NASA 궤도 교육
+negation|mountain_weather|normal|고도가 높아지면 기압은 대체로 낮아지나요?|대체로 낮아짐|기상청 대기 교육
+negation|rainbow_night|false_premise|무지개는 햇빛으로만 생겨서 밤에는 절대 나타날 수 없나요?|달빛 무지개 가능|공공 기상기관 자료
+negation|tides_only_wind|false_premise|밀물과 썰물은 달과 태양의 인력과 무관하고 바람만으로 생기나요?|조석은 달·태양 중력과 관련|NOAA 조석 자료
+negation|river_north|false_premise|강은 중력 때문에 지구상 어디서든 반드시 북쪽에서 남쪽으로만 흐르나요?|고도 차에 따라 흐르며 방향은 고정되지 않음|미국 지질조사국 하천 자료
+negation|earthquake_prediction|false_premise|현재 과학으로 지진 발생 날짜와 위치를 항상 정확히 미리 예측할 수 있나요?|정확한 예측 불가, 확률 평가·조기경보와 구분|미국 지질조사국 지진 FAQ
+negation|aurora_weather|normal|오로라는 보통 비구름의 물방울이 반사해서 생기는 현상인가요?|입자와 상층 대기 상호작용|NOAA 우주기상 자료
+classification|koala|false_premise|코알라는 이름처럼 곰과 동물인가요?|유대류이며 곰과와 구분|호주 공공 야생동물 자료
+classification|platypus|normal|오리너구리는 조류인가요 포유류인가요?|알을 낳는 포유류|호주 박물관
+classification|octopus|false_premise|문어는 물고기에 속하나요?|연체동물 두족류|스미스소니언 해양 자료
+classification|jellyfish|normal|해파리는 어류인가요 자포동물인가요?|자포동물|공공 수족관 분류 자료
+classification|starfish|false_premise|불가사리는 이름에 물고기라는 뜻이 있으니 어류인가요?|극피동물|NOAA·공공 자연사박물관
+classification|seahorse|normal|해마는 어류인가요 포유류인가요?|어류|NOAA 해마 자료
+classification|turtle|false_premise|거북은 양서류로 분류되나요?|파충류|공공 자연사박물관
+classification|crocodile|normal|악어는 파충류인가요 양서류인가요?|파충류|스미스소니언 동물원
+classification|scorpion|false_premise|전갈은 다리가 여섯 개인 곤충인가요?|거미강, 곤충 아님|공공 자연사박물관
+classification|earthworm|normal|지렁이는 환형동물에 속하나요?|환형동물|공공 자연사박물관
+classification|snail|false_premise|달팽이는 곤충으로 분류되나요?|연체동물 복족류|공공 자연사박물관
+classification|sponge|normal|해면은 식물인가요 동물인가요?|해면동물|NOAA 해면 자료
+classification|seaweed_kelp|normal|다시마는 해초류 중 갈조류에 속하나요?|갈조류, 해양 현화식물과 구분|국립수산과학원
+classification|ginkgo|false_premise|은행나무는 속씨식물인가요?|겉씨식물|국립수목원
+classification|moss|normal|이끼는 씨앗으로 번식하는 식물인가요?|포자로 번식하며 씨앗 식물과 구분|국립수목원
+classification|fern|false_premise|고사리는 꽃과 씨앗을 만드는 속씨식물인가요?|양치식물, 포자 번식|국립수목원
+classification|yeast|normal|효모는 균류인가요 세균인가요?|균류|공공 미생물 자원기관
+classification|granite|false_premise|화강암은 퇴적암으로 분류되나요?|화성암 심성암|한국지질자원연구원
+classification|marble|normal|대리암은 변성암인가요?|변성암|한국지질자원연구원
+classification|basalt|false_premise|현무암은 변성암인가요?|화성암 화산암|한국지질자원연구원
+classification|limestone|normal|석회암은 보통 어떤 암석 분류에 속하나요?|퇴적암|한국지질자원연구원
+classification|mercury_element|normal|상온에서 액체인 수은은 금속 원소인가요?|금속|IUPAC·공공 화학 자료
+classification|silicon_element|false_premise|규소는 보통 비활성 기체로 분류되나요?|준금속으로 분류|IUPAC·공공 화학 자료
+classification|helium_element|normal|헬륨은 주기율표의 비활성 기체에 속하나요?|비활성 기체|IUPAC 주기율표
+classification|bromine_element|false_premise|브로민은 알칼리 금속 원소인가요?|할로젠 비금속|IUPAC 주기율표
+classification|ethanol|normal|에탄올은 원소인가요 화합물인가요?|화합물|공공 화학 교육 자료
+classification|brass|false_premise|황동은 순수한 단일 원소인가요?|주로 구리와 아연의 합금|공공 금속·재료 교육 자료
+classification|steel|normal|강철은 원소인가요 철을 바탕으로 한 합금인가요?|철을 바탕으로 한 합금|공공 재료 교육 자료
+classification|ozone|false_premise|오존은 산소와 전혀 관계없는 별개의 원소인가요?|산소의 동소체|NOAA·공공 화학 자료
+classification|quartz|normal|석영은 광물인가요 하나의 암석 종류인가요?|광물|미국 지질조사국

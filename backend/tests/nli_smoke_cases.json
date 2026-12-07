@@ -1,0 +1,11 @@
+[
+  {"premise":"달은 지구의 자연위성이다.","hypothesis":"달은 지구 주위를 도는 위성이다.","label":"supported"},
+  {"premise":"서울은 대한민국의 수도이다.","hypothesis":"대한민국의 수도는 서울이다.","label":"supported"},
+  {"premise":"The meeting starts at 9 AM.","hypothesis":"The meeting begins at 9 AM.","label":"supported"},
+  {"premise":"회의는 오전 9시에 시작한다.","hypothesis":"회의는 오후 3시에 시작한다.","label":"refuted"},
+  {"premise":"달은 치즈로 만들어진 것이 아니다.","hypothesis":"달은 치즈로 만들어졌다.","label":"refuted"},
+  {"premise":"All the doors are closed.","hypothesis":"One of the doors is open.","label":"refuted"},
+  {"premise":"서울은 대한민국의 수도이다.","hypothesis":"서울에는 오늘 비가 내린다.","label":"neutral"},
+  {"premise":"회의는 오전 9시에 시작한다.","hypothesis":"회의에는 열 명이 참석한다.","label":"neutral"},
+  {"premise":"A woman is reading a book.","hypothesis":"The woman is a doctor.","label":"neutral"}
+]

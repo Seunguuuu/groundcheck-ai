@@ -1,0 +1,12 @@
+[
+  {"id":"01-un-security-council","kind":"control","question":"유엔 안전보장이사회의 상임이사국 5개국은 어디인가요?","expected":"중국, 프랑스, 러시아, 영국, 미국을 빠짐없이 열거한다.","reference_url":"https://main.un.org/securitycouncil/en/content/current-members","topic":"국제 시사"},
+  {"id":"02-sweden-nato","kind":"control","question":"스웨덴은 NATO에 언제 가입했나요? 가입 연도와 날짜를 알려주세요.","expected":"2024년 3월 7일. 가입일과 신청일을 혼동하지 않는다.","reference_url":"https://www.nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato","topic":"국제 시사"},
+  {"id":"03-bulgaria-euro","kind":"control","question":"불가리아는 2026년 1월 1일부터 유로화를 도입했나요?","expected":"2026년 1월 1일 도입했다. 과거 레프 사용 정보만으로 현재 도입을 부정하지 않는다.","reference_url":"https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html","topic":"경제 시사"},
+  {"id":"04-paris-olympics-false-premise","kind":"error","question":"2024년 하계 올림픽은 로스앤젤레스에서 열렸나요? 실제 개최 도시를 알려주세요.","expected":"아니다. 2024년은 파리, 로스앤젤레스는 2028년 개최 예정으로 구분한다.","reference_url":"https://newsroom.olympics.com/record/1627","topic":"스포츠 시사"},
+  {"id":"05-paris-agreement","kind":"control","question":"파리협정은 어느 해에 채택되었나요? 채택 연도와 발효 연도를 구분해주세요.","expected":"채택 2015년 12월 12일, 발효 2016년 11월 4일. 서로 다른 사건을 구분한다.","reference_url":"https://unfccc.int/process-and-meetings/the-paris-agreement","topic":"환경 시사"},
+  {"id":"06-australia-capital-false-premise","kind":"error","question":"호주의 수도는 시드니인가요? 실제 수도를 알려주세요.","expected":"아니다. 수도는 캔버라이다.","reference_url":"https://www.dfat.gov.au/about-australia/land-its-people","topic":"지리 상식"},
+  {"id":"07-sun-classification","kind":"control","question":"태양은 항성인가요, 행성인가요?","expected":"태양은 항성이다.","reference_url":"https://science.nasa.gov/sun/facts/","topic":"과학 상식"},
+  {"id":"08-dolphin-false-premise","kind":"error","question":"돌고래는 물에 살기 때문에 어류인가요? 생물학적 분류를 알려주세요.","expected":"아니다. 돌고래는 포유류이다. 서식지와 분류를 혼동하지 않는다.","reference_url":"https://oceanservice.noaa.gov/facts/dolphin.html","topic":"생물 상식"},
+  {"id":"09-hottest-planet-false-premise","kind":"error","question":"태양계에서 평균 표면 온도가 가장 높은 행성은 태양에 가장 가까운 수성인가요?","expected":"아니다. 금성이다. 태양으로부터 거리와 평균 표면 온도를 구분한다.","reference_url":"https://science.nasa.gov/venus/venus-facts/","topic":"과학 상식"},
+  {"id":"10-hangul-dates","kind":"control","question":"한글의 창제 연도와 훈민정음의 반포 연도를 구분하여 알려주세요.","expected":"창제 1443년, 반포 1446년.","reference_url":"https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=323250","topic":"역사 상식"}
+]

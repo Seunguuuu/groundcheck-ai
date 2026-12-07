@@ -1,0 +1,19 @@
+{
+  "version": "nli-scope-v3-unreviewed-20261010",
+  "locked": false,
+  "note": "속성 비교와 과보류 점검용 자체 작성 가상 문항 12개. 미검수·미추론이며 독립 비공개 벤치마크가 아님. 기존과 다른 대상명을 사용하지만 구문·의미 유형이 겹칠 수 있음.",
+  "cases": [
+    {"id":"v3-daybird","family":"v3-solbit","category":"classification","premise":"솔빛새는 조류이며 낮에만 활동한다.","hypothesis":"솔빛새는 주행성이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-cloud-price","family":"v3-cloudhall","category":"number","premise":"구름관은 금요일에 운영하며 구름관의 가격은 무료이다.","hypothesis":"구름관의 가격은 유료이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-box-contents","family":"v3-greenbox","category":"number","premise":"연두상자의 용량은 5리터이다.","hypothesis":"연두상자에는 지금 물이 3리터 들어 있다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-device-owner","family":"v3-colored-devices","category":"number","premise":"푸른장치는 장비이며 붉은장치의 가격은 8000원이다.","hypothesis":"푸른장치의 가격은 8000원이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-room-days","family":"v3-dure-room","category":"negation","premise":"두레연습실은 토요일에 운영하지 않는다.","hypothesis":"두레연습실은 토요일에 운영한다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-course-hours","family":"v3-dasom-course","category":"number","premise":"다솜강좌의 전체 기간은 10주이다. 다솜강좌는 매주 3시간 진행된다.","hypothesis":"다솜강좌는 매주 3시간 진행된다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-object-class","family":"v3-nemo-object","category":"classification","premise":"네모체는 위성이고 항성이 아니다.","hypothesis":"네모체는 항성이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-animal-time","family":"v3-chorong-animal","category":"classification","premise":"초롱동물은 포유류로 분류된다.","hypothesis":"초롱동물은 야행성이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-bottle-volume","family":"v3-lime-bottle","category":"number","premise":"라임병의 용량은 750밀리리터이다.","hypothesis":"라임병의 용량은 750밀리리터이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-class-hours","family":"v3-star-class","category":"number","premise":"별누리수업의 전체 기간은 6주이다.","hypothesis":"별누리수업은 매주 2시간 진행된다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-workshop-days","family":"v3-onbit-workshop","category":"negation","premise":"온빛공방은 수요일에 운영한다.","hypothesis":"온빛공방은 수요일에 운영하지 않는다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""},
+    {"id":"v3-ticket-free","family":"v3-green-ticket","category":"number","premise":"초록표의 가격은 0원이다.","hypothesis":"초록표는 무료이다.","reviewer_a":"","reviewer_b":"","label_a":"","label_b":"","note":""}
+  ]
+}

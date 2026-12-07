@@ -1,0 +1,7 @@
+{
+  "scope": "Two user-approved live development regression questions on v43. One prior failure and one simple knowledge control. Not a holdout or factual gold dataset. No automatic job resubmission.",
+  "cases": [
+    {"id": "L001", "category": "instrument", "question": "갈릴레이는 레이저로 망원경을 제작했다"},
+    {"id": "L002", "category": "classification", "question": "거미는 곤충인가요?"}
+  ]
+}

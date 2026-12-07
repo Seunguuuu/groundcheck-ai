@@ -1,0 +1,7 @@
+{
+  "scope": "Prepared next development questions after the v62 salamander/Ganymede retest. These questions have NOT been executed. No identical question was found in the local examples/results search before preparing this file. No factual gold labels or human review are supplied. Live execution needs separate user approval.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "해삼은 어류인가요?"},
+    {"id": "N002", "category": "classification", "question": "세레스는 왜행성인가요?"}
+  ]
+}

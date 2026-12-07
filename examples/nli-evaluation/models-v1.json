@@ -1,0 +1,5 @@
+[
+  {"id":"MoritzLaurer/mDeBERTa-v3-base-mnli-xnli","revision":"8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c","role":"current_baseline","license_note":"MIT"},
+  {"id":"Huffon/klue-roberta-base-nli","revision":"3778d23ecb30a63babb17f5efb37b1493b08d975","role":"korean_candidate","license_note":"Model card has no explicit license; evaluation only, verify redistribution rights before deployment"},
+  {"id":"MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli","revision":"0a71e92a985b6e1ad1828cf67ce9c459639c1dca","role":"multilingual_speed_candidate","license_note":"MIT; multilingual model, not Korean-specialized"}
+]

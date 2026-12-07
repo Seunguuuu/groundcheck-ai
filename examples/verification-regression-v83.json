@@ -1,0 +1,30 @@
+{
+  "dataset_role": "development_regression",
+  "description": "유형별 고정 개발 질문 24개. 미실행이며 정답·사람 판정 없음. 비공개 성능 시험셋이 아님.",
+  "cases": [
+    {"id":"D001","type":"classification","question":"오리너구리는 포유류인가요?"},
+    {"id":"D002","type":"classification","question":"문어는 척추동물인가요?"},
+    {"id":"D003","type":"classification","question":"대나무는 풀인가요?"},
+    {"id":"D004","type":"classification","question":"수성은 항성인가요?"},
+    {"id":"D005","type":"quantity","question":"문어의 심장은 세 개인가요?"},
+    {"id":"D006","type":"quantity","question":"정팔면체의 면은 몇 개인가요?"},
+    {"id":"D007","type":"quantity","question":"피아노의 표준 건반 수는 몇 개인가요?"},
+    {"id":"D008","type":"quantity","question":"토성의 고리는 한 개인가요?"},
+    {"id":"D009","type":"year","question":"아폴로 11호는 1969년에 달에 착륙했나요?"},
+    {"id":"D010","type":"year","question":"한글은 언제 창제되었나요?"},
+    {"id":"D011","type":"year","question":"조선은 1392년에 건국됐나요?"},
+    {"id":"D012","type":"year","question":"제1차 세계대전은 1918년에 끝났나요?"},
+    {"id":"D013","type":"cause","question":"철이 녹스는 원인은 무엇인가요?"},
+    {"id":"D014","type":"cause","question":"소리는 왜 진공에서 전달되지 않나요?"},
+    {"id":"D015","type":"cause","question":"달의 모양이 달라 보이는 원인은 무엇인가요?"},
+    {"id":"D016","type":"cause","question":"비가 내린 뒤 무지개가 보이는 원인은 무엇인가요?"},
+    {"id":"D017","type":"comparison","question":"금성은 수성보다 뜨거운 행성인가요?"},
+    {"id":"D018","type":"comparison","question":"빛은 소리보다 빠른가요?"},
+    {"id":"D019","type":"comparison","question":"질량과 무게의 차이는 무엇인가요?"},
+    {"id":"D020","type":"comparison","question":"해수와 담수의 차이는 무엇인가요?"},
+    {"id":"D021","type":"ambiguous_or_insufficient","question":"가상의 누리행성에는 달이 세 개인가요?"},
+    {"id":"D022","type":"ambiguous_or_insufficient","question":"가람 연구소의 비공개 실험은 성공했나요?"},
+    {"id":"D023","type":"ambiguous_or_insufficient","question":"모든 금속은 어떤 조건에서도 자석에 붙나요?"},
+    {"id":"D024","type":"ambiguous_or_insufficient","question":"별이 빛나는 이유는 모두 같은가요?"}
+  ]
+}

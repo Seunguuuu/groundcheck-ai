@@ -1,0 +1,7 @@
+{
+  "scope":"Two user-approved live development diagnostics. New questions for this run, not unseen holdout or factual gold. No automatic job resubmission.",
+  "cases":[
+    {"id":"D001","category":"classification","question":"돌고래는 어류인가요, 포유류인가요?"},
+    {"id":"D002","category":"instrument","question":"구텐베르크는 레이저로 금속활자를 제작했다"}
+  ]
+}

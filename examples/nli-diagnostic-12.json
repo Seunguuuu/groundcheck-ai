@@ -1,0 +1,14 @@
+[
+  {"id":"capital-short","premise":"호주의 수도는 캔버라입니다.","hypothesis":"호주의 수도는 캔버라입니다.","expected":"supported"},
+  {"id":"capital-alias","premise":"오스트레일리아의 수도는 캔버라이다.","hypothesis":"호주의 수도는 캔버라입니다.","expected":"supported"},
+  {"id":"capital-negative-alternatives","premise":"호주의 수도는 시드니도 멜버른도 아닌 바로 캔버라입니다.","hypothesis":"호주의 수도는 캔버라입니다.","expected":"supported"},
+  {"id":"capital-wrong-city","premise":"호주의 수도는 캔버라입니다.","hypothesis":"호주의 수도는 시드니입니다.","expected":"refuted"},
+  {"id":"capital-explicit-negation","premise":"호주의 수도는 캔버라입니다.","hypothesis":"호주의 수도는 캔버라가 아닙니다.","expected":"refuted"},
+  {"id":"creation-supported","premise":"한글은 1443년에 창제되었습니다.","hypothesis":"한글은 1443년에 창제되었습니다.","expected":"supported"},
+  {"id":"creation-wrong-year","premise":"한글은 1443년에 창제되었습니다.","hypothesis":"한글은 1446년에 창제되었습니다.","expected":"refuted"},
+  {"id":"different-events","premise":"한글은 1443년에 창제되었습니다.","hypothesis":"훈민정음은 1446년에 반포되었습니다.","expected":"neutral"},
+  {"id":"sun-classification","premise":"태양은 항성입니다.","hypothesis":"태양은 행성입니다.","expected":"refuted"},
+  {"id":"dolphin-classification","premise":"돌고래는 어류가 아니라 포유류입니다.","hypothesis":"돌고래는 어류입니다.","expected":"refuted"},
+  {"id":"insufficient-population","premise":"호주의 수도는 캔버라입니다.","hypothesis":"캔버라의 인구는 100만 명입니다.","expected":"neutral"},
+  {"id":"rhetorical-source-pair","premise":"호주의 수도 캔버라(Canberra)가 있는 호주 수도 특별구(Australian Capital Territory)는 야외 어드벤처와 도심의 즐길 거리, 예술적 감성을 한 곳에서 모두 경험할 수 있는 매력적인 여행지입니다.","hypothesis":"왜 크지도 않고, 위치도 애매한 캔버라가 호주의 수도가 되었을까...이 부분은 많은 분들이 블로그나 지식인을 통해 설명을 해주셨는데요.","expected_conflict":false}
+]

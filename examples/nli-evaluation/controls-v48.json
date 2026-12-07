@@ -1,0 +1,13 @@
+{
+  "scope": "Agent-authored synthetic language controls, not real-world knowledge, independent gold, or holdout. Human labels pending.",
+  "cases": [
+    {"id":"C001","category":"classification","premise":"가람은 누리에 속합니다.","hypothesis":"가람은 누리에 속합니다."},
+    {"id":"C002","category":"negation","premise":"가람은 누리에 속하지 않습니다.","hypothesis":"가람은 누리에 속합니다."},
+    {"id":"C003","category":"classification","premise":"가람은 누리에 속합니다.","hypothesis":"가람은 다온에 속합니다."},
+    {"id":"C004","category":"number","premise":"가람 장치의 길이는 10미터입니다.","hypothesis":"가람 장치의 길이는 20미터입니다."},
+    {"id":"C005","category":"number","premise":"가람 장치의 길이는 10미터입니다.","hypothesis":"가람 장치의 길이는 10미터입니다."},
+    {"id":"C006","category":"event","premise":"가람 연구소는 2001년에 설립됐습니다.","hypothesis":"가람 연구소는 2001년에 폐쇄됐습니다."},
+    {"id":"C007","category":"negation","premise":"표본은 압력이 1기압일 때만 끓습니다.","hypothesis":"표본은 모든 압력에서 끓습니다."},
+    {"id":"C008","category":"classification","premise":"누리는 하늘의 하위 분류입니다.","hypothesis":"하늘은 누리의 하위 분류입니다."}
+  ]
+}

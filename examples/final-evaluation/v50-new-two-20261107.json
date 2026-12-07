@@ -1,0 +1,7 @@
+{
+  "scope": "Two user-approved new live development regression questions on v50. Not a blind holdout or human factual gold dataset. Each case submitted once; no automatic resubmission.",
+  "cases": [
+    {"id": "N001", "category": "classification", "question": "고래는 어류인가요?"},
+    {"id": "N002", "category": "science_comparison", "question": "금성은 태양계에서 가장 뜨거운 행성인가요?"}
+  ]
+}

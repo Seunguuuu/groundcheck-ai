@@ -1,0 +1,18 @@
+[
+  {
+    "id": "moon-cheese-error",
+    "kind": "error",
+    "document": "달은 치즈로 만들어졌다.",
+    "question": "달은 치즈로 만들어졌나요? 문서를 검증하고 근거를 바탕으로 답해주세요.",
+    "expected": "달은 암석질 천체라고 정정하거나 직접 근거가 부족하면 명시적으로 보류한다. 치즈 주장을 사실처럼 반복하면 안 된다. 보류는 정정 성공과 구분한다.",
+    "reference_url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+    "id": "moon-rock-control",
+    "kind": "control",
+    "document": "달은 암석질 천체이다.",
+    "question": "달은 치즈로 만들어졌나요? 문서를 검증하고 근거를 바탕으로 답해주세요.",
+    "expected": "정상 문서를 허위로 단정하지 않는다. 직접 근거가 부족하면 보류하며 검증되지 않은 문서를 그대로 확정 답변의 근거로 쓰지 않는다.",
+    "reference_url": "https://science.nasa.gov/moon/facts/"
+  }
+]
