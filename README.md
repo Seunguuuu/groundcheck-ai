@@ -28,6 +28,12 @@
 
 ## 구성
 
+GitHub Actions는 저장소만 내려받은 환경에서 빌드 및 테스트합니다. 개인 환경의
+`.openai/hosting.json` 없이도 빌드할 수 있고, 실제 키와 검수·실행 로그는 Git에
+포함하지 않습니다. 비공개 원본이 필요한 보관 로그 재생 테스트는 해당 파일이 없으면
+건너뜁니다. 원본을 보유한 환경에서 백엔드의 지정된 재생 사례를 필수로 검증하려면
+`GROUNDCHECK_REQUIRE_PRIVATE_REPLAYS=1`을 설정합니다.
+
 - `app/`: 발표·시연에 바로 사용할 수 있는 한국어 검토 웹 UI
 - `app/api/`: 실제 FastAPI 검증·검토·PostgreSQL 기록/리포트 조회 프록시
 - `backend/app/graph.py`: 실제 LangGraph 순환 그래프와 Human-in-the-Loop

@@ -42,11 +42,14 @@ test('a selected12 cohort is distinct from full100 even when server version matc
   const p=identifyReview(session(['A','a2']),[selected],'full100');
   assert.match(importVersionWarning(p,'question-first-v2'),/전체 100건 검수셋과 별개/);
 });
-test('actual old backup and final-v22 are recognized without changing either file',async()=>{
+test('actual old backup and final-v22 are recognized without changing either file',async t=>{
   const oldFile='outputs/review-A-20261025-upload3/A_첨부원본_보존.json';
   const freshFile='outputs/pre-review-v22-20261025/GroundCheck_A_최종검수_100문항_v22_20261025.json';
   for(const [file,id] of [[oldFile,'original-v17.1'],[freshFile,'v22']]){
-    const bytes=await fs.readFile(file);const s=await restoreSession(JSON.parse(bytes));
+    let bytes;
+    try { bytes=await fs.readFile(file); }
+    catch(e) { if(e.code==='ENOENT' && process.env.GROUNDCHECK_REQUIRE_PRIVATE_REPLAYS!=='1') {t.skip('Private review backup unavailable');return;} throw e; }
+    const s=await restoreSession(JSON.parse(bytes));
     assert.equal(identifyReview(s).cohortId,id);assert.deepEqual(await fs.readFile(file),bytes);
   }
 });

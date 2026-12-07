@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
 import {digest, restoreSession, reviewSummary} from '../app/lib/blindReview.ts';
 import {validateOriginalBlindReview, exportUiSession, importUiSession, main} from '../scripts/final-nli-review-ui-v35.mjs';
 
@@ -132,7 +133,9 @@ test('CLI argument errors fail before reading/writing and Python scorer accepts 
   await assert.rejects(() => main(['import-ui', '--review', 'not-read', '--output', 'not-written']), /필수/);
   // Cross-language identity validation uses the actual Python preparation/scorer,
   // synthetic runtime files and predictions only. No provider/model/DB is loaded.
-  const python = path.resolve('.venv/Scripts/python.exe');
+  const localPython = path.resolve(process.platform === 'win32' ? '.venv/Scripts/python.exe' : '.venv/bin/python');
+  const python = process.env.GROUNDCHECK_TEST_PYTHON
+    || (existsSync(localPython) ? localPython : process.platform === 'win32' ? 'python' : 'python3');
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'groundcheck-v35-bridge-'));
   try {
     const prepare = "import json,sys;from pathlib import Path;from app.services.final_evaluation import build_plan,prepare_review;from app.services.evidence_trace import input_snapshot;root=Path(sys.argv[1]);src=root/'backend'/'app';src.mkdir(parents=True);(src/'version.py').write_text('version=1');p=build_plan({'cases':[{'id':'R001','question':'합성 질문인가요?'}]},root,'question-first-v35-test');e={'id':'e','text':'합성 근거다.','source':'fixture','source_url':'https://example.invalid'};h='합성 주장이다.';raw={'model':'synthetic','model_revision':'synthetic-rev','label':'supported','confidence':.8,'probabilities':{'supported':.8,'refuted':.1,'neutral':.1}};v={'claim':h,'evidence':e,'relation_checks':[{'evidence_id':'e','source':'fixture','input_snapshot':input_snapshot(e['text'],h),'raw_prediction':raw}]};r={'id':'R001','question':'합성 질문인가요?','pipelineVersion':p['pipeline_version'],'plan_sha256':p['plan_sha256'],'code_sha256':p['code_sha256'],'httpStatus':200,'result':{'question':'합성 질문인가요?','answer':h,'status':'needs_review','answer_coverage':{'pipeline_version':p['pipeline_version']},'verdicts':[v]}};m,b=prepare_review(p,[r],root);(root/'manifest.json').write_text(json.dumps(m,ensure_ascii=False),encoding='utf-8');(root/'blind.json').write_text(json.dumps(b,ensure_ascii=False),encoding='utf-8')";

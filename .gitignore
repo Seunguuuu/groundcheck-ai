@@ -56,7 +56,9 @@ next-env.d.ts
 
 # Local builds and slide authoring intermediates
 /.build/
-/build/
+/build/*
+!/build/local-cloudflare-bindings.ts
+!/build/sites-vite-plugin.ts
 /.presentation-build-*/
 /.chart-data-*/
 /.openai/

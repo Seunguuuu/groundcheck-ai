@@ -1,13 +1,24 @@
 import vinext from "vinext";
 import { defineConfig, loadEnv } from "vite";
-import hostingConfig from "./.openai/hosting.json";
 import { sites } from "./build/sites-vite-plugin";
 import { fileURLToPath } from 'node:url';
+import { readFile } from 'node:fs/promises';
 
 const SITE_CREATOR_PLACEHOLDER_DATABASE_ID =
   "00000000-0000-4000-8000-000000000000";
 
-const { d1, r2 } = hostingConfig;
+async function loadHostingBindings(): Promise<{d1?: string; r2?: string}> {
+  const config = new URL('./.openai/hosting.json', import.meta.url);
+  let raw: string;
+  try {
+    raw = await readFile(config, 'utf8');
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return {};
+    throw error;
+  }
+  const { d1, r2 } = JSON.parse(raw);
+  return { d1, r2 };
+}
 
 // macOS Seatbelt blocks FSEvents, so Codex previews need polling for HMR.
 const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === "seatbelt";
@@ -23,6 +34,7 @@ export default defineConfig(async ({ mode }) => {
       server: {host:'127.0.0.1',port:3000,strictPort:true},
     };
   }
+  const { d1, r2 } = await loadHostingBindings();
   const localBindingConfig = {
     main: "./worker/index.ts",
     compatibility_flags: ["nodejs_compat"],

@@ -153,9 +153,12 @@ before(async () => {
 });
 after(async () => {await server?.close();});
 
-test('observed A-only review preserves real input identities and never invents human labels', async () => {
+test('observed A-only review preserves real input identities and never invents human labels', async t => {
   const file=new URL('../outputs/v46-structured-20261107/nli-diagnostics-final/reviewer-A-blind.json',import.meta.url);
-  const raw=JSON.parse(await fs.readFile(file,'utf8'));
+  let bytes;
+  try { bytes=await fs.readFile(file,'utf8'); }
+  catch(error) { if(error.code==='ENOENT' && process.env.GROUNDCHECK_REQUIRE_PRIVATE_REPLAYS!=='1') {t.skip('Private review inputs unavailable');return;} throw error; }
+  const raw=JSON.parse(bytes);
   const pack=await validateObservedHashes(parseObservedReview(raw));
   assert.deepEqual(observedProgress(pack),{total:32,completed:0,unreviewable:0});
   assert.equal(pack.reviewer_id,'A');assert.ok(pack.pairs.every(p=>p.human_label===null));
@@ -164,19 +167,37 @@ test('observed A-only review preserves real input identities and never invents h
   assert.throws(()=>parseObservedReview({...pack,review_status:'confirmed'}),/미검수/);
 });
 
-test('readonly observed review API exposes only blank review fields and rejects unknown paths', async () => {
+async function missingReplay(file) {
+  try { await fs.access(new URL(file, import.meta.url)); return false; }
+  catch (error) {
+    if (error.code === 'ENOENT' && process.env.GROUNDCHECK_REQUIRE_PRIVATE_REPLAYS !== '1') return true;
+    throw error;
+  }
+}
+
+test('readonly observed review API rejects unknown paths and handles present or unavailable archives', async () => {
   const {GET}=await server.ssrLoadModule('/app/api/nli-observed-review/route.ts');
   const response=await GET(new Request('http://localhost/api/nli-observed-review?set=observed32'));
+  assert.equal((await GET(new Request('http://localhost/api/nli-observed-review?set=../../.env'))).status,400);
+  if (await missingReplay('../outputs/v46-structured-20261107/nli-diagnostics-final/frozen-plan.json')) {
+    assert.equal(response.status,503);
+    assert.deepEqual(await response.json(),{error:'review_set_unavailable'});
+    return;
+  }
   assert.equal(response.status,200);
   const value=await response.json();assert.equal(value.pairs.length,32);
   assert.ok(value.pairs.every(p=>p.human_label===null));
   assert.equal(value.models,undefined);assert.equal(value.prediction,undefined);
-  assert.equal((await GET(new Request('http://localhost/api/nli-observed-review?set=../../.env'))).status,400);
 });
 
 test('synthetic controls stay separate from real observed pairs and start unreviewed', async () => {
   const {GET}=await server.ssrLoadModule('/app/api/nli-observed-review/route.ts');
   const response=await GET(new Request('http://localhost/api/nli-observed-review?set=controls8'));
+  if (await missingReplay('../outputs/v48-classification-20261107/controls/frozen-plan.json')) {
+    assert.equal(response.status,503);
+    assert.deepEqual(await response.json(),{error:'review_set_unavailable'});
+    return;
+  }
   assert.equal(response.status,200);
   const pack=await validateObservedHashes(parseObservedReview(await response.json()));
   assert.equal(pack.dataset_role,'synthetic_language_controls_not_holdout');
